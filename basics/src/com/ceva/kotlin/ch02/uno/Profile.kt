@@ -16,5 +16,5 @@ fun main(){
     print("Ingrese su peso: ")
     val peso = readln()
 
-    println("Usuario: $name, edad: $edad, sexo: $sexo, altura: $altura, peso: $peso")
+    println("Usuario: \"$name\", edad: $edad, sexo: $sexo, altura: $altura, peso: $peso")
 }
